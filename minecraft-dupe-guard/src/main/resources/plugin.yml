@@ -1,0 +1,15 @@
+name: DupeGuard
+version: '${version}'
+main: dev.example.dupeguard.DupeGuardPlugin
+api-version: '1.21'
+author: YourName
+description: Basic safeguards and logging for suspicious oversized item stacks.
+commands:
+  dupeguard:
+    description: DupeGuard administration command.
+    usage: /dupeguard <status|reload>
+    permission: dupeguard.admin
+permissions:
+  dupeguard.admin:
+    description: Allows use of DupeGuard admin commands.
+    default: op

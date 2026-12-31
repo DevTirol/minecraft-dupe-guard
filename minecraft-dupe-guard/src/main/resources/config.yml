@@ -1,0 +1,14 @@
+# DupeGuard configuration
+# This plugin provides basic safeguards only. It cannot prevent every possible duplication exploit.
+
+check-inventory-clicks: true
+check-inventory-drags: true
+check-pickups: true
+
+# Log suspicious oversized stacks to the console.
+log-suspicious-stacks: true
+
+# Send a message to staff with dupeguard.admin when a suspicious stack is detected.
+notify-staff: true
+
+staff-message: "&c[DupeGuard] &7Suspicious oversized stack detected from &f%player%&7: &f%item% x%amount%"
